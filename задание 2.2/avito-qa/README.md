@@ -24,6 +24,6 @@
 
 ## Структура
 
-- task-tracker.spec.ts — E2E-тесты Playwright
+- tests/task-tracker.spec.ts — E2E-тесты Playwright
 - TESTCASES.md — описание тест-кейсов
 - BUGS.md — баги
